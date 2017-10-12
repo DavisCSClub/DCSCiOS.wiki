@@ -1,4 +1,3 @@
-## Getting Started 
 
 1. Make sure you have XCode 9 installed on your computer
 2. On our DCSCiOS github page, click "Clone or Download", then "Open in Xcode".
