@@ -2,6 +2,8 @@ Hello everyone. My name is Andrew Cope and I'm happy to welcome you to the DCSC 
 
 I'll post materials here in the Wiki tab of our Github repository. 
 
+If you have any questions, you can always email me at `ajcope` at `ucd..`
+
 ## (Very) Tentative Schedule:
 
 Week 1 (10/12): Introduction to XCode 9 and iOS Storyboards
