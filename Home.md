@@ -4,6 +4,8 @@ I'll post materials here in the Wiki tab of our Github repository.
 
 If you have any questions, you can always email me at `ajcope` at `ucdavis.edu`
 
+If you'd like to discuss anything with the group, feel free to write a post in "issues". You can also just white an issue to say hello. 
+
 ## (Very) Tentative Schedule:
 
 Week 1 (10/12): Introduction to XCode 9 and iOS Storyboards
