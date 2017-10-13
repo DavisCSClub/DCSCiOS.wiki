@@ -4,7 +4,7 @@ I'll post materials here in the Wiki tab of our Github repository.
 
 If you have any questions, you can always email me at `ajcope` at `ucdavis.edu`
 
-If you'd like to discuss anything with the group, feel free to write a post in "issues". You can also just white an issue to say hello. 
+If you'd like to discuss anything with the group, feel free to write a post in "issues". Normally you use "issues" as a bug tracker, but we'll just use it as a forum to chat. 
 
 ## (Very) Tentative Schedule:
 
