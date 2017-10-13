@@ -11,5 +11,8 @@ This is a classic "my first app" project. We didn't go over Swift in detail the 
 ### 3. Make a quiz:
 A quiz is just a series of questions and different answers. Conveniently enough, you know all about Labels and Buttons. 
 
+### 4. Create App Icon
+Design an icon for the app. If multiple people make an icon, maybe we'll vote on the one we like best.
+
 ### 4. Whatever your little heart desires:
 I don't want to limit you. Go nuts. 
